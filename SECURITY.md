@@ -4,4 +4,4 @@ Please do not open a public issue for a security problem. On the page of the rep
 
 Tell us what you found and how to see it. You get an answer within a few days.
 
-Everything here is an early preview, so only the newest version gets fixes.
+No version has been released yet, so fixes go to the main branch.
